@@ -25,4 +25,6 @@ Open `index.html` in your browser, or start a local server from the project fold
 python3 -m http.server 4173
 ```
 
-Then visit [http://localhost:4173](http://localhost:4173).
+In this Codespace, open the [website preview](https://solid-doodle-774rxp5jv9v53xj5q-4173.app.github.dev/). It serves the main page, including the glitch-hunt and leaderboard sections.
+
+The Codespaces preview is private and is available while the forwarded port and Codespace are active. For a local server, open `http://localhost:4173`.
